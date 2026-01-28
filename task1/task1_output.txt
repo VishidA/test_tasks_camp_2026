@@ -1,0 +1,5 @@
+C:\Users\Lenovo\PyCharmMiscProject\.venv\Scripts\python.exe C:\Users\Lenovo\PyCharmMiscProject\task1.py 
+Generated list: [22, 20, 1, 21, 8, 8, 13, 12, 12, 19, 5, 24, 21, 5, 7, 16, 26, 19, 15, 11, 8, 8, 6, 25, 4, 15]
+Depth of deepest lake: 21
+
+Process finished with exit code 0
